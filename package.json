@@ -24,5 +24,8 @@
   },
   "imports": {
     "#app.commerce.config": "./src/commerce-extensibility-1/.generated/app.commerce.config.js"
+  },
+  "jest": {
+    "transform": {}
   }
 }
