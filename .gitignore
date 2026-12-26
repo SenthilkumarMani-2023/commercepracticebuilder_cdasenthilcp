@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+.aio
+workspace.json
+*credentials*.json
+*secret*.json
+*.pem
+*.key
+dist/
+coverage/
+.DS_Store

@@ -1,0 +1,40 @@
+{
+  "eventing": {
+    "commerce": [
+      {
+        "events": [
+          {
+            "description": "Log customer saves after the transaction commits.",
+            "env": [
+              "saas"
+            ],
+            "fields": [
+              {
+                "name": "id"
+              },
+              {
+                "name": "updated_at"
+              }
+            ],
+            "label": "Customer Saved",
+            "name": "observer.customer_save_commit_after",
+            "runtimeActions": [
+              "customer-events/customer-event-handler"
+            ]
+          }
+        ],
+        "provider": {
+          "description": "Customer save event logging provider.",
+          "label": "Customer Events"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "description": "Log validated Adobe Commerce customer save events.",
+    "displayName": "Customer Event Logger",
+    "id": "proj-a9b4f4bf-90c6-4b84-bacc-745a4c7045e0",
+    "upgradeMode": "manual",
+    "version": "1.0.0"
+  }
+}
