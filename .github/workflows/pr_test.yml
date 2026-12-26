@@ -38,6 +38,7 @@ jobs:
       - name: Build
         env:
           AIO_RUNTIME_NAMESPACE: ${{ secrets.AIO_RUNTIME_NAMESPACE }}
+          NODE_OPTIONS: --experimental-vm-modules
         uses: adobe/aio-apps-action@4.1.0
         with:
           os: ${{ matrix.os }}
@@ -47,3 +48,5 @@ jobs:
         with:
           os: ${{ matrix.os }}
           command: test
+      - name: Run Vitest tests
+        run: npm test

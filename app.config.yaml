@@ -1,3 +1,5 @@
+hooks:
+  test: npm test
 extensions:
   # This extension is required for app management. Do not remove.
   commerce/extensibility/1:
